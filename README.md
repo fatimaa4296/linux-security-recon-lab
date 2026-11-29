@@ -31,6 +31,6 @@ report.md       controlled reconnaissance lab report (added at the end)
 |---|---|---|
 | 1 | Linux fundamentals: files, permissions, users, processes, logs | [Done](notes/day01-linux-fundamentals.md) |
 | 2 | Passive reconnaissance: whois and DNS | [Done](notes/day02-passive-recon.md) |
-| 3 | Active recon and enumeration with Nmap | Planned |
+| 3 | Active recon and enumeration with Nmap | [Done](notes/day03-active-recon-nmap.md) |
 | 4 | Wireshark, Burp Suite and OWASP ZAP | Planned |
 | 5 | Controlled reconnaissance lab report | Planned |
