@@ -23,14 +23,14 @@ README.md
 notes/          learning notes, one file per day
 screenshots/    redacted lab screenshots
 lab/            command outputs (sanitised)
-report.md       controlled reconnaissance lab report (added at the end)
+report.md       controlled reconnaissance lab report (final deliverable)
 ```
 
 ## Progress
 | Day | Topic | Status |
 |---|---|---|
 | 1 | Linux fundamentals: files, permissions, users, processes, logs | [Done](notes/day01-linux-fundamentals.md) |
-| 2 | Passive reconnaissance: whois and DNS | Planned |
-| 3 | Active recon and enumeration with Nmap | Planned |
-| 4 | Wireshark, Burp Suite and OWASP ZAP | Planned |
-| 5 | Controlled reconnaissance lab report | Planned |
+| 2 | Passive reconnaissance: whois and DNS | [Done](notes/day02-passive-recon.md) |
+| 3 | Active recon and enumeration with Nmap | [Done](notes/day03-active-recon-nmap.md) |
+| 4 | Wireshark, Burp Suite and OWASP ZAP | [Done](notes/day04-wireshark-burp-zap.md), [findings report](lab/day04-findings-report.md) |
+| 5 | Controlled reconnaissance lab report | [Done](report.md) |
